@@ -1,0 +1,11 @@
+# Personal: never publish these
+voice-profile.json
+settings.json
+runs/
+
+# Downloaded or made by install.ps1
+.venv/
+voice-model/
+voiceprint-model/
+__pycache__/
+*.log
